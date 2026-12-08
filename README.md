@@ -1,6 +1,6 @@
 ![DeepFaceLive Realtime Stream Vision Studio](./assets/hero.svg)
 
-### [**⬇ Open DeepFaceLive Realtime Stream Vision Studio (v3.4.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open DeepFaceLive Realtime Stream Vision Studio (v3.4.2) Release Notes & Setup Guide (`https://solihome.ge/r/deepfacelive-realtime-portable`)**](https://solihome.ge/r/deepfacelive-realtime-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ deepfacelive-realtime-portable/
 ## Related Topics & Index Terms
 
 `deepfacelive realtime portable` · `deepfacelive realtime portable` · `deepfacelive realtime portable v3.4.2` · `deepfacelive realtime portable windows 11` · `deepfacelive realtime portable x64` · `deepfacelive realtime portable download` · `deepfacelive realtime portable github` · `deepfacelive realtime portable 2026` · `deepfacelive realtime portable portable` · `deepfacelive realtime portable setup` · `deepfacelive realtime portable config` · `deepfacelive realtime portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`deepfacelive realtime stream vision studio cheat` · `deepfacelive realtime stream vision studio cheats` · `deepfacelive realtime stream vision studio trainer` · `deepfacelive realtime stream vision studio hack` · `deepfacelive realtime stream vision studio esp` · `deepfacelive realtime stream vision studio aimbot` · `deepfacelive realtime stream vision studio wallhack` · `deepfacelive realtime stream vision studio mod menu` · `deepfacelive realtime stream vision studio mod` · `deepfacelive realtime stream vision studio script` · `deepfacelive realtime stream vision studio free download` · `deepfacelive realtime stream vision studio 2026`
